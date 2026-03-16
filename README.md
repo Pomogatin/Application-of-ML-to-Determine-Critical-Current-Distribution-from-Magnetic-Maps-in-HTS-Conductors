@@ -65,6 +65,13 @@
 
 ---
 
+**Автор:** Хохряков Владимир Александрович  
+**Научные и исследовательские базы:** 
+- Московский авиационный институт (национальный исследовательский университет)
+- НИЦ «Курчатовский институт»
+
+---
+
 <a name="english"></a>
 ## 🇬🇧 Project Description (EN)
 
@@ -103,4 +110,6 @@ The algorithms were trained using two types of physical measurements collected f
 
 ---
 **Author:** Vladimir Khokhriakov  
-**Institution:** Moscow Aviation Institute (MAI)
+**Research Institutions:** 
+- Moscow Aviation Institute (National Research University)
+- National Research Center "Kurchatov Institute"
