@@ -1,0 +1,40 @@
+# Игнорировать системные файлы Mac
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Игнорировать кэш и артефакты Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Игнорировать виртуальные окружения (если они будут)
+venv/
+env/
+.env
+.venv
+
+# Игнорировать настройки IDE (VS Code, PyCharm)
+.vscode/
+.idea/
+
+# Игнорировать сырые "тяжелые" данные или мусорные CSV, если они не нужны на GitHub
+# Если хочешь залить только result_with_vac2_median.csv, то можно закомментировать этот блок.
+# Но если у тебя там лежат исходники карт на гигабайты - раскомментируй строку ниже:
+data/*.txt 
+data/*.csv
+
+images/rf_improved_validation.png
+
+
+src/dataframesamplestest.py
+src/addmedian.py
+src/randomforestmodellog.py
+
+
+samplesdescription.md
+
+polynomregression.py
+# Игнорировать Jupyter Notebook чекпоинты (если когда-то решишь использовать)
+.ipynb_checkpoints/
